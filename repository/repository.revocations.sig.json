@@ -1,0 +1,6 @@
+{
+  "algorithm": "ed25519",
+  "key_id": "xiazhiye-revocation-v2",
+  "schema_version": 1,
+  "signature_hex": "bbb962cbb57650be5e102ee2b11bfc2808920248148acd4953b267f187e86127fec4fd69eceac286bd1c42089b24e53c61e5bb0a95f7be65ce126682b7ec000f"
+}

@@ -1,0 +1,72 @@
+{
+  "index_sha256": "a35d685b84b3feae36abaa0253cb1c230c4a7168f4399ca540a8692ece838549",
+  "packages": [
+    {
+      "capabilities": [
+        "tool"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "69d5ac39d48d0f0607723d4de9efcf1a25b8d1cc1894867483cf02c2317823a3",
+          "size_bytes": 294
+        },
+        {
+          "path": "manifest.sig.json",
+          "sha256": "a64ea5960a203c9d4bc204788693ff4f6e9a1cf6cc34a0aae5b3053afc3e83da",
+          "size_bytes": 244
+        },
+        {
+          "path": "package.sig.json",
+          "sha256": "4f0c9d5b4b3d44caf5e80c45ba0f5cf298f9bc7d3dc51e3cdea4dfe8aa6927bd",
+          "size_bytes": 333
+        }
+      ],
+      "manifest_key_id": "xiazhiye-builtin-v1",
+      "manifest_sha256": "69d5ac39d48d0f0607723d4de9efcf1a25b8d1cc1894867483cf02c2317823a3",
+      "package_key_id": "xiazhiye-builtin-v1",
+      "package_sha256": "13461f2f4fb43757b719fa4e31fb3d2d933f692a56221300aca472aa9d0266a6",
+      "path": "packages/clock/1.0.0",
+      "permissions": [
+        "read"
+      ],
+      "plugin_id": "clock",
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "tool"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "manifest.json",
+          "sha256": "fd595aea9bb24452ceb73e58213f37e4cf368d422dc202651141aa07bebf0f60",
+          "size_bytes": 292
+        },
+        {
+          "path": "manifest.sig.json",
+          "sha256": "085f615d5f22e8a6f95829b1636f2db69682f184217156bfd10932082ddbd0fb",
+          "size_bytes": 244
+        },
+        {
+          "path": "package.sig.json",
+          "sha256": "8d14ebdad724af8cdb612fbb334c28c152dea1ccf51c9cbb0141326f62d4a8ad",
+          "size_bytes": 333
+        }
+      ],
+      "manifest_key_id": "xiazhiye-builtin-v1",
+      "manifest_sha256": "fd595aea9bb24452ceb73e58213f37e4cf368d422dc202651141aa07bebf0f60",
+      "package_key_id": "xiazhiye-builtin-v1",
+      "package_sha256": "ff01453a830d344c0f713c84ad95114fb2bf2f8a0412930c8550c65fafb78620",
+      "path": "packages/echo/1.0.0",
+      "permissions": [
+        "read"
+      ],
+      "plugin_id": "echo",
+      "version": "1.0.0"
+    }
+  ],
+  "schema_version": 1
+}

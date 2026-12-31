@@ -1,0 +1,877 @@
+{
+  "aibom_sha256": "e34e79d161c7c56218a01a4a26fec79dd4954aa5429d4e0f5b7c5726b4a0784a",
+  "algorithm": "sha256",
+  "dependencies": {
+    "dependencies": [
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "installed_version": "4.15.1",
+        "license": "NOASSERTION",
+        "name": "anyio",
+        "normalized_name": "anyio",
+        "parents": [
+          "httpx2"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/mypyc/ast_serialize",
+        "installed_version": "0.13.1",
+        "license": "NOASSERTION",
+        "name": "ast-serialize",
+        "normalized_name": "ast-serialize",
+        "parents": [
+          "mypy"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://cbor2.readthedocs.io/en/latest/versionhistory.html",
+        "installed_version": "6.3.0",
+        "license": "NOASSERTION",
+        "name": "cbor2",
+        "normalized_name": "cbor2",
+        "parents": [
+          "webauthn"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Documentation, https://cffi.readthedocs.io/",
+        "installed_version": "2.1.1",
+        "license": "NOASSERTION",
+        "name": "cffi",
+        "normalized_name": "cffi",
+        "parents": [
+          "cryptography"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changes, https://click.palletsprojects.com/page/changes/",
+        "installed_version": "8.5.0",
+        "license": "NOASSERTION",
+        "name": "click",
+        "normalized_name": "click",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/tartley/colorama",
+        "installed_version": "0.4.6",
+        "license": "BSD License",
+        "name": "colorama",
+        "normalized_name": "colorama",
+        "parents": [
+          "pytest",
+          "tqdm"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://github.com/coveragepy/coveragepy",
+        "installed_version": "7.17.0",
+        "license": "Apache-2.0",
+        "name": "coverage",
+        "normalized_name": "coverage",
+        "parents": [
+          "pytest-cov"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "cryptography>=43.0"
+        ],
+        "direct": true,
+        "homepage": "changelog, https://cryptography.io/en/latest/changelog/",
+        "installed_version": "50.0.2",
+        "license": "NOASSERTION",
+        "name": "cryptography",
+        "normalized_name": "cryptography",
+        "parents": [
+          "webauthn",
+          "pyopenssl"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": null,
+        "installed_version": null,
+        "license": "NOASSERTION",
+        "name": "exceptiongroup",
+        "normalized_name": "exceptiongroup",
+        "parents": [
+          "pytest",
+          "anyio"
+        ],
+        "present": false,
+        "scopes": [
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://py-filelock.readthedocs.io/en/latest/changelog.html",
+        "installed_version": "4.2.10",
+        "license": "NOASSERTION",
+        "name": "filelock",
+        "normalized_name": "filelock",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://google.github.io/flatbuffers/",
+        "installed_version": "25.12.19",
+        "license": "Apache 2.0",
+        "name": "flatbuffers",
+        "normalized_name": "flatbuffers",
+        "parents": [
+          "onnxruntime"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://filesystem-spec.readthedocs.io/en/latest/changelog.html",
+        "installed_version": "2026.9.0",
+        "license": "NOASSERTION",
+        "name": "fsspec",
+        "normalized_name": "fsspec",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://github.com/python-hyper/h11",
+        "installed_version": "0.16.0",
+        "license": "MIT",
+        "name": "h11",
+        "normalized_name": "h11",
+        "parents": [
+          "httpcore2"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Documentation, https://huggingface.co/docs/hub/xet/index",
+        "installed_version": "1.8.0",
+        "license": "Apache Software License",
+        "name": "hf-xet",
+        "normalized_name": "hf-xet",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+        "installed_version": "2.16.0",
+        "license": "BSD License",
+        "name": "httpcore2",
+        "normalized_name": "httpcore2",
+        "parents": [
+          "httpx2"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+        "installed_version": "2.16.0",
+        "license": "BSD License",
+        "name": "httpx2",
+        "normalized_name": "httpx2",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": null,
+        "installed_version": null,
+        "license": "NOASSERTION",
+        "name": "httpx2-jsfetch",
+        "normalized_name": "httpx2-jsfetch",
+        "parents": [
+          "httpx2"
+        ],
+        "present": false,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://github.com/huggingface/huggingface_hub",
+        "installed_version": "2.4.0",
+        "license": "Apache-2.0",
+        "name": "huggingface-hub",
+        "normalized_name": "huggingface-hub",
+        "parents": [
+          "tokenizers"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "installed_version": "3.20",
+        "license": "NOASSERTION",
+        "name": "idna",
+        "normalized_name": "idna",
+        "parents": [
+          "httpx2",
+          "anyio"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [
+          "inferactively-pymdp==1.0.5"
+        ],
+        "direct": true,
+        "homepage": null,
+        "installed_version": null,
+        "license": "NOASSERTION",
+        "name": "inferactively-pymdp",
+        "normalized_name": "inferactively-pymdp",
+        "parents": [],
+        "present": false,
+        "scopes": [
+          "optional:bio-research"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/pytest-dev/iniconfig",
+        "installed_version": "2.3.1",
+        "license": "NOASSERTION",
+        "name": "iniconfig",
+        "normalized_name": "iniconfig",
+        "parents": [
+          "pytest"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/mypyc/librt",
+        "installed_version": "0.16.0",
+        "license": "NOASSERTION",
+        "name": "librt",
+        "normalized_name": "librt",
+        "parents": [
+          "mypy"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "mypy>=1.10"
+        ],
+        "direct": true,
+        "homepage": "Homepage, https://www.mypy-lang.org/",
+        "installed_version": "2.4.0",
+        "license": "NOASSERTION",
+        "name": "mypy",
+        "normalized_name": "mypy",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/python/mypy_extensions",
+        "installed_version": "1.1.0",
+        "license": "NOASSERTION",
+        "name": "mypy_extensions",
+        "normalized_name": "mypy-extensions",
+        "parents": [
+          "mypy"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "numpy>=1.26,<3"
+        ],
+        "direct": true,
+        "homepage": "homepage, https://numpy.org",
+        "installed_version": "2.4.6",
+        "license": "NOASSERTION",
+        "name": "numpy",
+        "normalized_name": "numpy",
+        "parents": [
+          "onnxruntime"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [
+          "onnxruntime>=1.20,<2"
+        ],
+        "direct": true,
+        "homepage": "https://onnxruntime.ai",
+        "installed_version": "1.31.1",
+        "license": "MIT License",
+        "name": "onnxruntime",
+        "normalized_name": "onnxruntime",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Documentation, https://packaging.pypa.io/",
+        "installed_version": "26.3",
+        "license": "NOASSERTION",
+        "name": "packaging",
+        "normalized_name": "packaging",
+        "parents": [
+          "pytest",
+          "onnxruntime",
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Change Log, https://python-path-specification.readthedocs.io/en/latest/changes.html",
+        "installed_version": "1.1.1",
+        "license": "Mozilla Public License 2.0 (MPL 2.0)",
+        "name": "pathspec",
+        "normalized_name": "pathspec",
+        "parents": [
+          "mypy"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "Pillow>=10.0"
+        ],
+        "direct": true,
+        "homepage": "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "installed_version": "13.0.0",
+        "license": "NOASSERTION",
+        "name": "Pillow",
+        "normalized_name": "pillow",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:dev",
+          "optional:visuals"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/pytest-dev/pluggy",
+        "installed_version": "1.7.0",
+        "license": "MIT",
+        "name": "pluggy",
+        "normalized_name": "pluggy",
+        "parents": [
+          "pytest",
+          "pytest-cov"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://developers.google.com/protocol-buffers/",
+        "installed_version": "7.36.2",
+        "license": "3-Clause BSD License",
+        "name": "protobuf",
+        "normalized_name": "protobuf",
+        "parents": [
+          "onnxruntime"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [
+          "psutil>=5.9"
+        ],
+        "direct": true,
+        "homepage": "https://github.com/giampaolo/psutil",
+        "installed_version": "7.2.2",
+        "license": "BSD-3-Clause",
+        "name": "psutil",
+        "normalized_name": "psutil",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/pyasn1/pyasn1",
+        "installed_version": "0.6.5",
+        "license": "BSD-2-Clause",
+        "name": "pyasn1",
+        "normalized_name": "pyasn1",
+        "parents": [
+          "webauthn",
+          "pyasn1-modules"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://github.com/pyasn1/pyasn1-modules",
+        "installed_version": "0.4.2",
+        "license": "BSD",
+        "name": "pyasn1-modules",
+        "normalized_name": "pyasn1-modules",
+        "parents": [
+          "webauthn"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://github.com/eliben/pycparser",
+        "installed_version": "3.12",
+        "license": "NOASSERTION",
+        "name": "pycparser",
+        "normalized_name": "pycparser",
+        "parents": [
+          "cffi"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Homepage, https://pygments.org",
+        "installed_version": "2.21.0",
+        "license": "NOASSERTION",
+        "name": "pygments",
+        "normalized_name": "pygments",
+        "parents": [
+          "pytest"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://pyopenssl.org/",
+        "installed_version": "26.5.1",
+        "license": "Apache-2.0",
+        "name": "pyOpenSSL",
+        "normalized_name": "pyopenssl",
+        "parents": [
+          "webauthn"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      },
+      {
+        "declared": [
+          "pytest>=8.0"
+        ],
+        "direct": true,
+        "homepage": "Changelog, https://docs.pytest.org/en/stable/changelog.html",
+        "installed_version": "9.1.1",
+        "license": "NOASSERTION",
+        "name": "pytest",
+        "normalized_name": "pytest",
+        "parents": [
+          "pytest-cov"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "pytest-cov>=5.0"
+        ],
+        "direct": true,
+        "homepage": "Sources, https://github.com/pytest-dev/pytest-cov",
+        "installed_version": "7.1.0",
+        "license": "MIT License",
+        "name": "pytest-cov",
+        "normalized_name": "pytest-cov",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "https://pyyaml.org/",
+        "installed_version": "6.0.3",
+        "license": "MIT",
+        "name": "pyyaml",
+        "normalized_name": "pyyaml",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [
+          "ruff>=0.6"
+        ],
+        "direct": true,
+        "homepage": "https://docs.astral.sh/ruff",
+        "installed_version": "0.17.1",
+        "license": "NOASSERTION",
+        "name": "ruff",
+        "normalized_name": "ruff",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:dev"
+        ]
+      },
+      {
+        "declared": [
+          "tokenizers>=0.20,<1"
+        ],
+        "direct": true,
+        "homepage": "Homepage, https://github.com/huggingface/tokenizers",
+        "installed_version": "0.23.3",
+        "license": "Apache Software License",
+        "name": "tokenizers",
+        "normalized_name": "tokenizers",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": null,
+        "installed_version": null,
+        "license": "NOASSERTION",
+        "name": "tomli",
+        "normalized_name": "tomli",
+        "parents": [
+          "pytest",
+          "mypy",
+          "huggingface-hub"
+        ],
+        "present": false,
+        "scopes": [
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "homepage, https://tqdm.github.io",
+        "installed_version": "4.70.1",
+        "license": "MPL-2.0 AND MIT",
+        "name": "tqdm",
+        "normalized_name": "tqdm",
+        "parents": [
+          "huggingface-hub"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Documentation, https://truststore.readthedocs.io",
+        "installed_version": "0.10.5",
+        "license": "NOASSERTION",
+        "name": "truststore",
+        "normalized_name": "truststore",
+        "parents": [
+          "httpx2",
+          "httpcore2"
+        ],
+        "present": true,
+        "scopes": [
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [],
+        "direct": false,
+        "homepage": "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "installed_version": "4.16.0",
+        "license": "NOASSERTION",
+        "name": "typing-extensions",
+        "normalized_name": "typing-extensions",
+        "parents": [
+          "cryptography",
+          "mypy",
+          "pyopenssl",
+          "huggingface-hub",
+          "httpx2",
+          "anyio"
+        ],
+        "present": true,
+        "scopes": [
+          "runtime",
+          "optional:dev",
+          "optional:embeddings"
+        ]
+      },
+      {
+        "declared": [
+          "webauthn==3.0.1"
+        ],
+        "direct": true,
+        "homepage": "Homepage, https://github.com/duo-labs/py_webauthn",
+        "installed_version": "3.0.1",
+        "license": "NOASSERTION",
+        "name": "webauthn",
+        "normalized_name": "webauthn",
+        "parents": [],
+        "present": true,
+        "scopes": [
+          "runtime"
+        ]
+      }
+    ],
+    "schema_version": 1,
+    "source": {
+      "path": "pyproject.toml",
+      "sha256": "78870d1933e928d803638b2cb876aef02a8284c960786d89b608de109d99254a"
+    }
+  },
+  "model_asset_trust_roots": [
+    {
+      "key_count": 1,
+      "path": "deploy/model-assets/trust.json",
+      "present": true,
+      "revoked_key_count": 0,
+      "sha256": "c00d5aecb084ad2ed86062ece81bef54a0e40390c8751372b4a58f91b6649085"
+    }
+  ],
+  "model_assets": {
+    "files": [],
+    "inventory_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_hash_bytes": 268435456,
+    "roots": [
+      {
+        "file_count": 0,
+        "label": "models",
+        "present": false
+      },
+      {
+        "file_count": 0,
+        "label": "conversation_files/models",
+        "present": false
+      }
+    ],
+    "schema_version": 1
+  },
+  "plugins": [
+    {
+      "capabilities": [
+        "tool"
+      ],
+      "dependencies": [],
+      "entrypoint": "python:builtin.clock",
+      "execution_mode": "in_process_readonly",
+      "implementation_path": "packages/core/builtin_tools.py",
+      "implementation_sha256": "5304cdf244ce3bebb4dec588ed8e4022cf0324c0798ff342d2d80dff19168bcc",
+      "isolation_backend": null,
+      "license": "NOASSERTION",
+      "manifest_path": "deploy/plugins/clock/manifest.json",
+      "manifest_sha256": "69d5ac39d48d0f0607723d4de9efcf1a25b8d1cc1894867483cf02c2317823a3",
+      "permissions": [
+        "read"
+      ],
+      "plugin_id": "clock",
+      "source_kind": "builtin_python",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "tool"
+      ],
+      "dependencies": [],
+      "entrypoint": "python:builtin.echo",
+      "execution_mode": "in_process_readonly",
+      "implementation_path": "packages/core/builtin_tools.py",
+      "implementation_sha256": "5304cdf244ce3bebb4dec588ed8e4022cf0324c0798ff342d2d80dff19168bcc",
+      "isolation_backend": null,
+      "license": "NOASSERTION",
+      "manifest_path": "deploy/plugins/echo/manifest.json",
+      "manifest_sha256": "fd595aea9bb24452ceb73e58213f37e4cf368d422dc202651141aa07bebf0f60",
+      "permissions": [
+        "read"
+      ],
+      "plugin_id": "echo",
+      "source_kind": "builtin_python",
+      "verified": true,
+      "version": "1.0.0"
+    }
+  ],
+  "revocation_trust_root": {
+    "path": "deploy/plugins/revocation-trust.json",
+    "present": true,
+    "sha256": "110f1acf76bf9acbbfce18b2b457660b0896a3ffbc92545b8b68f3d40d48a6a1"
+  },
+  "schema_version": 1,
+  "trust_root": {
+    "path": "deploy/plugins/trust.json",
+    "present": true,
+    "sha256": "5a564a0112a0b12502877a23910939a3ed7de9ac543d0e7b7d464797fa6838c5"
+  }
+}

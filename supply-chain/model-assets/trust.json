@@ -1,0 +1,11 @@
+{
+  "algorithm": "ed25519",
+  "keys": [
+    {
+      "key_id": "xiazhiye-model-v1",
+      "public_key_hex": "26190cb7db542b5352d9b26382da36d23da67c16ba1eed6e406f40b5341bb386"
+    }
+  ],
+  "revoked_key_ids": [],
+  "schema_version": 1
+}

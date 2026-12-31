@@ -1,0 +1,18 @@
+{
+  "algorithm": "ed25519",
+  "keys": [
+    {
+      "key_id": "xiazhiye-revocation-v1",
+      "public_key_hex": "872ca1aae6d5598ce647df0ed66049fb774aa29e6bee6e7b7b5361c6d87613a5"
+    },
+    {
+      "key_id": "xiazhiye-revocation-v2",
+      "public_key_hex": "80d2ea20956d60ab602d1019d0f093b1b9cecaa13ec486b8c6a2f0dc058de939"
+    }
+  ],
+  "revoked_key_ids": [
+    "xiazhiye-revocation-v1"
+  ],
+  "revoked_plugins": [],
+  "schema_version": 1
+}

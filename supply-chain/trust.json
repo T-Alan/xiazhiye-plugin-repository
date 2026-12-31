@@ -1,0 +1,12 @@
+{
+  "algorithm": "ed25519",
+  "keys": [
+    {
+      "key_id": "xiazhiye-builtin-v1",
+      "public_key_hex": "ec6baa0cfb0acde3b75f06ca3bb39dae486589cd8b76793649b7a661ce2ff213"
+    }
+  ],
+  "revoked_key_ids": [],
+  "revoked_plugins": [],
+  "schema_version": 1
+}

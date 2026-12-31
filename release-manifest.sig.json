@@ -1,0 +1,6 @@
+{
+  "algorithm": "ed25519",
+  "key_id": "xiazhiye-builtin-v1",
+  "schema_version": 1,
+  "signature_hex": "f5bbec0823aa6e8cb024a5fea272a923bcb07e3a5f42e7763b1acf4f741bd66334b87af1d4160743795be1b2e4ee99bb4e407c58e7c2c42800272135c295d102"
+}

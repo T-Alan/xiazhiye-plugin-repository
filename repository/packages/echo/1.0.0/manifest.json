@@ -1,0 +1,12 @@
+{
+  "id": "echo",
+  "version": "1.0.0",
+  "entrypoint": "python:builtin.echo",
+  "execution_mode": "in_process_readonly",
+  "isolation_backend": null,
+  "capabilities": ["tool"],
+  "permissions": ["read"],
+  "input_schema": "string",
+  "output_schema": "string",
+  "error_schema": "string"
+}
